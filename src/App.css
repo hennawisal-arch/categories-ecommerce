@@ -1,0 +1,49 @@
+.navbar{
+  background-color: rgb(164, 163, 163) !important;
+  color: aliceblue;
+  cursor: pointer;
+  padding: 20px;
+}
+
+.nav-link{
+  color: rgb(10, 11, 11) !important;
+  
+}
+
+a:hover{
+color: aliceblue !important;
+}
+
+.active{
+  color: rgb(10, 11, 11) !important;
+}
+
+.image{
+  width: 100vw;
+  height: 80vh;
+}
+.image-1{
+  width: 300px;
+  height: 300px;
+}
+
+.p-img{
+  width: 300px;
+  height: 300px;
+}
+
+
+.img-1{
+  width: 80px ;
+  border-radius: 50px ;
+}
+.footer{
+  background-color: black;
+  color: rgb(112, 103, 103);
+  padding: 40px; 
+ cursor: pointer;
+}
+
+p:hover{
+  color: aliceblue !important;
+}
